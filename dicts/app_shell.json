@@ -530,5 +530,13 @@
     "This undo action will not make any code changes.": "此復原操作不會變更任何程式碼。",
     "Confirming this undo action will make the following changes:": "確認此復原操作後，將套用以下變更：",
     "Only the conversation will be rewound; your files will be left as-is.": "只會將對話回復至先前狀態，您的檔案將保持不變。",
-    "Revert file changes": "還原檔案變更"
+    "Revert file changes": "還原檔案變更",
+    "Collapse All Folders": "收合全部資料夾",
+    "Expand All Folders": "展開全部資料夾",
+    "Download Diagnostics": "下載診斷資料",
+    "Toggle Between Light/Dark Themes": "切換淺色／深色主題",
+    "Pin This Conversation": "釘選此對話",
+    "Mark This Conversation as Unread": "將此對話標示為未讀",
+    "Copy Conversation Markdown": "複製對話 Markdown",
+    "Open Project Picker": "開啟專案選擇器"
 }

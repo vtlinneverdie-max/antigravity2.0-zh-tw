@@ -609,5 +609,22 @@
     "Orchestrator Model": "協調器模型",
     "Plans the work, makes design decisions, and reviews the result. Pick a top-tier model. You can also pick one per conversation from the Orchestrator row in the model menu.": "負責規劃工作、做出設計決策並審查結果。建議選擇頂級模型。您也可以在模型選單的「協調器」列中，為每個對話個別選擇模型。",
     "Executor Model": "執行模型",
-    "Carries out the plan: searches, edits, builds, and tests. Pick a faster, cheaper model.": "負責執行規劃，包括搜尋、編輯、建置與測試。建議選擇速度較快、成本較低的模型。"
+    "Carries out the plan: searches, edits, builds, and tests. Pick a faster, cheaper model.": "負責執行規劃，包括搜尋、編輯、建置與測試。建議選擇速度較快、成本較低的模型。",
+    "Search settings": "搜尋設定",
+    "Environment": "環境",
+    "Configure global network secrets and environment variables for your remote environments.": "為您的遠端環境設定全域網路密鑰與環境變數。",
+    "Network secrets": "網路密鑰",
+    "+ Add secret": "+ 新增密鑰",
+    "Add secret": "新增密鑰",
+    "Never exposed inside your environment. Injected by the proxy only on requests to allowed hosts.": "絕不會暴露在您的環境內部。僅在向允許的主機發送請求時由 Proxy 注入。",
+    "No global network secrets saved yet.": "尚未儲存任何全域網路密鑰。",
+    "Environment variables": "環境變數",
+    "+ Add variable": "+ 新增變數",
+    "Add variable": "新增變數",
+    "Available directly inside your environment. Code running in the environment can read these values.": "可直接在您的環境內部使用。在該環境中執行的程式碼可以讀取這些值。",
+    "No global environment variables saved yet.": "尚未儲存任何全域環境變數。",
+    "Seasonal touches": "季節性點綴",
+    "Small holiday details through Jan 1": "持續至 1 月 1 日的節日小彩蛋",
+    "Context and quota indicator": "上下文與配額指示器",
+    "Show how full the context window is next to the send button. Click it for a breakdown and to see your model quota.": "在傳送按鈕旁顯示上下文視窗的使用量。點擊可查看詳細分佈與您的模型配額。"
 }
